@@ -1,0 +1,77 @@
+﻿.app-wrapper {
+  min-height: 100vh;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #f0efff, #f8f9ff, #f3efff);
+}
+
+.app-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.task-section {
+  margin-top: 28px;
+  background: #ffffff;
+  border: 1px solid #e8eaf2;
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-shadow: 0 12px 35px rgba(40, 40, 90, 0.05);
+}
+
+.section-title h2 {
+  margin: 0 0 7px;
+  font-size: 23px;
+  color: #252542;
+}
+
+.section-title p {
+  margin: 0;
+  color: #9293a5;
+  font-size: 14px;
+}
+
+.clear-section {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.clear-section button {
+  border: none;
+  background: transparent;
+  color: #dc5555;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clear-section button:hover {
+  text-decoration: underline;
+}
+
+.pending-message {
+  margin: 0;
+  color: #77788d;
+  text-align: center;
+  font-size: 13px;
+}
+
+.app-footer {
+  text-align: center;
+  color: #9293a5;
+  font-size: 12px;
+  padding: 28px 0;
+}
+
+@media (max-width: 600px) {
+  .app-wrapper {
+    padding: 22px 12px;
+  }
+
+  .task-section {
+    padding: 18px;
+    gap: 18px;
+  }
+}
